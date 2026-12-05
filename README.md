@@ -26,3 +26,9 @@ CSBS Student | Aspiring Cloud & Data Analyst
 
 ### Cash Flow
 ![Cash Flow](Cash_Flow.png)
+## Internship
+
+This project was completed as part of my
+CodeAlpha internship learning journey.
+
+Organization: [CodeAlpha](https://www.linkedin.com/company/codealpha/)
