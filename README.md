@@ -16,3 +16,13 @@ To present financial information in a clear and understandable visual format and
 
 ## Author
 CSBS Student | Aspiring Cloud & Data Analyst
+## Dashboard Preview
+
+### Income Statement
+![Income Statement](Income_Statement.png)
+
+### Balance Sheet
+![Balance Sheet](Balance_Sheet.png)
+
+### Cash Flow
+![Cash Flow](Cash_Flow.png)
